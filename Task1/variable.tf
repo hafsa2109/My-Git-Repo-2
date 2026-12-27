@@ -1,0 +1,1 @@
+#Variableisthe way to define values that can be reused throughout your Terraform configuration. Variables allow you to parameterize your Terraform code, making it more flexible and easier to manage. You can define variables in a separate file (like variable.tf) or directly within your main configuration files.
