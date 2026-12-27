@@ -1,0 +1,2 @@
+#azure....provider 
+#Provider is the plugin that allows Terraform to interact with Azure resources. It provides the necessary functionality to create, update, and delete resources in Azure. The provider block is used to configure the provider settings, such as authentication credentials and subscription details.
